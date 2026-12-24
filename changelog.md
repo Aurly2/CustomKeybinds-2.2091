@@ -1,3 +1,9 @@
+## v2.3.0
+- Ported to Geometry Dash 2.2091 and Geode v6.1.0 (Android32, Android64, and iOS)
+- Migrated gameplay, pause, and editor hooks from removed `UILayer::handleKeypress` / raw key fallthrough to `handleAction` and `GJActionID`
+- Updated `CCKeyboardDispatcher::m_pDelegates` to `m_pHandlers` and `CCLabelBMFont` keybind indicators to `geode::Label`
+- Added `KeyboardInputEvent`-based Escape key tracking so hardware Escape works with `handleAction`
+
 ## v2.2.2
 - Revert touch trigger fix due to users prefering the old behavior
   - Do note that this is technically a deviation from vanilla behavior, which does not allow secondary keys to be registered while a key is already held for the same player (you can try this yourself with W and Space with the mod disabled).

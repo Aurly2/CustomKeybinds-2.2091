@@ -2,6 +2,7 @@
 
 #include <Geode/Enums.hpp>
 #include <Geode/binding/LevelEditorLayer.hpp>
+#include <Geode/cocos/text_input_node/CCIMEDispatcher.h>
 #include <Geode/loader/SettingV3.hpp>
 #include <Geode/modify/EditorPauseLayer.hpp>
 #include <Geode/modify/EditorUI.hpp>
