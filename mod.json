@@ -5,7 +5,7 @@
 		"ios": "2.2091"
 	},
 	"version": "v2.3.0",
-	"id": "geode.custom-keybinds",
+	"id": "aurly.custom-keybinds",
 	"name": "Custom Keybinds",
 	"developer": "Aurly",
 	"description": "Custom vanilla keybind support for Geode",
